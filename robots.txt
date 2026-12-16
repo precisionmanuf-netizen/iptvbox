@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://precisionmanuf-netizen.github.io/iptvbox/sitemap.xml
